@@ -1,3 +1,2 @@
 # ai-infra-journey
-Transition journey from senior backend engineer to ai infra engineer
-10 years experience senior backend engineer starting journey for learning AI.
+An LLM inference server written in GO - continous batching, KV-cache management, paged attention
